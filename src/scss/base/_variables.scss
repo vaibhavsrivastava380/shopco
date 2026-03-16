@@ -1,0 +1,47 @@
+$color-black: #000000;
+$color-white: #ffffff;
+$color-bg-light: #f2f0f1;
+$color-bg-grey: #f0f0f0;
+$color-border: rgba(0, 0, 0, 0.1);
+$color-text-muted: rgba(0, 0, 0, 0.6);
+$color-text-faint: rgba(0, 0, 0, 0.4);
+$color-danger: #ff3333;
+$color-danger-bg: rgba(255, 51, 51, 0.1);
+
+$font-primary:
+  "Satoshi",
+  "Inter",
+  "Space Grotesk",
+  system-ui,
+  -apple-system,
+  sans-serif;
+$font-display: "Integral CF", "Space Grotesk", "Inter", system-ui, sans-serif;
+
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-xl: 1.25rem;
+$font-size-2xl: 1.5rem;
+
+$spacing-1: 0.25rem;
+$spacing-5: 1.25rem;
+$spacing-6: 1.5rem;
+
+$max-width-frame: 77.5rem;
+
+$radius-md: 0.5rem;
+$radius-lg: 0.75rem;
+$radius-xl: 1rem;
+$radius-2xl: 1.25rem;
+$radius-full: 9999px;
+
+$transition-fast: 150ms ease-in-out;
+$transition-base: 300ms ease-in-out;
+$transition-slow: 500ms ease-in-out;
+
+$shadow-card: 0 2px 12px rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+$z-navbar: 20;
+$z-drawer: 50;
+$z-modal: 100;

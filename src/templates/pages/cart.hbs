@@ -1,0 +1,72 @@
+<main class="cart-page" id="cart-main">
+  <div class="cart-page__inner">
+    <hr class="hr-divider" />
+
+    <nav aria-label="breadcrumb" class="breadcrumbs">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="#" data-route="home">Home</a></li>
+        <li class="breadcrumbs__divider">/</li>
+        <li class="breadcrumbs__item active" aria-current="page">Cart</li>
+      </ol>
+    </nav>
+
+    <div class="cart-page__empty" id="cart-empty-state">
+      <i class="bi bi-bag-x cart-page__empty-icon"></i>
+      <span>Your shopping cart is empty.</span>
+      <a href="#" data-route="shop" class="btn-primary-custom cart-page__shop-btn cart-page__empty-link">Shop Now</a>
+    </div>
+
+    <div id="cart-content" class="u-hide">
+      <h2 class="cart-page__title font-display">YOUR CART</h2>
+
+      <div class="cart-page__layout">
+
+        <div class="cart-page__items-panel">
+          <div id="cart-items-list">
+
+          </div>
+        </div>
+
+        <div class="order-summary">
+          <h2 class="order-summary__title">Order Summary</h2>
+
+          <div class="order-summary__row">
+            <span class="label">Subtotal</span>
+            <span class="value" id="order-subtotal">$0</span>
+          </div>
+          <div class="order-summary__row">
+            <span class="label">Discount (<span id="order-discount-pct">0</span>%)</span>
+            <span class="value value--danger" id="order-discount">-$0</span>
+          </div>
+          <div class="order-summary__row u-hide" id="promo-discount-row">
+            <span class="label">Promo Discount (<span id="promo-code-name"></span>)</span>
+            <span class="value value--danger" id="promo-discount-val">-$0</span>
+          </div>
+          <div class="order-summary__row">
+            <span class="label">Delivery Fee</span>
+            <span class="value">Free</span>
+          </div>
+
+          <hr />
+
+          <div class="order-summary__total">
+            <span class="label">Total</span>
+            <span class="value" id="order-total">$0</span>
+          </div>
+
+          <div class="order-summary__promo">
+            <div class="order-summary__promo-input">
+              <i class="bi bi-tag order-summary__promo-icon"></i>
+              <input type="text" id="promo-code-input" class="order-summary__promo-field" placeholder="Add promo code" />
+            </div>
+            <button class="order-summary__promo-btn" id="apply-promo-btn">Apply</button>
+          </div>
+
+          <button class="order-summary__checkout-btn" id="checkout-btn">
+            Go to Checkout <i class="bi bi-arrow-right order-summary__checkout-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>

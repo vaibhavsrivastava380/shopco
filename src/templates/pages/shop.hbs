@@ -1,0 +1,88 @@
+<main class="shop-page" id="shop-main">
+
+  <div class="shop-page__header">
+    <hr class="hr-divider" />
+    <nav aria-label="breadcrumb" class="breadcrumbs">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="#" data-route="home">Home</a></li>
+        <li class="breadcrumbs__divider">/</li>
+        <li class="breadcrumbs__item active" aria-current="page">Shop</li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="shop-page__layout">
+
+    <aside class="filters__sidebar" id="filters-sidebar" aria-label="Product filters">
+      <div class="filters__header">
+        <h3>Filters</h3>
+        <i class="bi bi-sliders"></i>
+      </div>
+
+      <div class="filters__section" id="filter-category-section">
+        <h4 id="filter-category-toggle">Category</h4>
+        <div class="filters__categories" id="filter-categories">
+
+        </div>
+      </div>
+    </aside>
+
+    <div class="shop-page__content">
+
+      <div class="shop-page__toolbar">
+        <div class="shop-page__title-row">
+          <h1 class="shop-page__page-title" id="shop-page-title">All Products</h1>
+
+          <button class="filters__mobile-trigger" id="mobile-filter-btn" aria-label="Open filters">
+            <i class="bi bi-sliders"></i> Filters
+          </button>
+        </div>
+        <div class="shop-page__meta">
+          <span class="shop-page__count" id="shop-count-label">Showing products...</span>
+          <div class="shop-page__sort">
+            Sort by:&nbsp;
+            <select id="sort-select" class="shop-page__sort-select" aria-label="Sort products">
+              <option value="most-popular">Most Popular</option>
+              <option value="newest">Newest</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="shop-page__grid" id="shop-products-grid">
+
+        <div class="skeleton-card"><div class="skeleton-card__image"></div><div class="skeleton-card__title"></div><div class="skeleton-card__price"></div></div>
+        <div class="skeleton-card"><div class="skeleton-card__image"></div><div class="skeleton-card__title"></div><div class="skeleton-card__price"></div></div>
+        <div class="skeleton-card"><div class="skeleton-card__image"></div><div class="skeleton-card__title"></div><div class="skeleton-card__price"></div></div>
+        <div class="skeleton-card"><div class="skeleton-card__image"></div><div class="skeleton-card__title"></div><div class="skeleton-card__price"></div></div>
+        <div class="skeleton-card"><div class="skeleton-card__image"></div><div class="skeleton-card__title"></div><div class="skeleton-card__price"></div></div>
+        <div class="skeleton-card"><div class="skeleton-card__image"></div><div class="skeleton-card__title"></div><div class="skeleton-card__price"></div></div>
+      </div>
+
+      <div class="pagination-custom" id="shop-pagination">
+        <button class="pagination-custom__prev" id="page-prev" aria-label="Previous page">
+          <i class="bi bi-arrow-left"></i> Previous
+        </button>
+        <div class="pagination-custom__pages" id="pagination-pages"></div>
+        <button class="pagination-custom__next" id="page-next" aria-label="Next page">
+          Next <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="filters__drawer u-hide" id="mobile-filters-drawer">
+    <div class="filters__drawer-panel">
+      <div class="filters__drawer-header">
+        <h3>Filters</h3>
+        <button id="mobile-filter-close" aria-label="Close filters"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="filters__section">
+        <h4>Category</h4>
+        <div class="filters__categories" id="mobile-filter-categories"></div>
+      </div>
+    </div>
+  </div>
+</main>

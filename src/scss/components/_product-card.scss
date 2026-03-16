@@ -1,0 +1,112 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  cursor: pointer;
+  text-decoration: none;
+  color: $color-black;
+
+  &:hover {
+    opacity: 1;
+  }
+
+  &__image-wrap {
+    position: relative;
+    background: $color-bg-light;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    width: 100%;
+    height: 0;
+    padding-bottom: 100%;
+    margin-bottom: 0.75rem;
+    flex-shrink: 0;
+  }
+
+  &__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $transition-slow;
+  }
+
+  &:hover &__image {
+    transform: scale(1.05);
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    flex: 0 0 auto;
+  }
+
+  &__name {
+    font-size: 20px;
+    font-weight: 700;
+    color: $color-black;
+    margin-bottom: 0.1rem;
+    transition: opacity $transition-fast;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    .product-card:hover & {
+      opacity: 0.7;
+    }
+  }
+
+  &__rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+
+    &-stars {
+      color: #ffc633;
+      font-size: 1.125rem;
+      display: flex;
+      gap: 2px;
+    }
+
+    &-value {
+      font-size: 14px;
+      color: $color-black;
+
+      &::before {
+        content: "";
+      }
+    }
+  }
+
+  &__pricing {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  &__price {
+    font-weight: 700;
+    font-size: 24px;
+    color: $color-black;
+  }
+
+  &__price-original {
+    font-weight: 700;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 0.4);
+    text-decoration: line-through;
+  }
+
+  &__discount-badge {
+    font-size: 12px;
+    font-weight: 500;
+    background: rgba(255, 51, 51, 0.1);
+    color: #ff3333;
+    padding: 0.375rem 0.75rem;
+    border-radius: $radius-full;
+  }
+}

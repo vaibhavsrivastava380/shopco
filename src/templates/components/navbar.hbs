@@ -1,0 +1,61 @@
+<nav class="navbar">
+  <div class="navbar__inner">
+
+    <button class="navbar__hamburger" id="nav-hamburger" aria-label="Open menu">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <a href="/" class="navbar__brand" data-route="home">SHOP.CO</a>
+
+    <ul class="navbar__menu">
+      <li><a class="navbar__menu-item" href="/shop" data-route="shop">Shop</a></li>
+      <li><a class="navbar__menu-item" href="#on-sale" data-route="shop">On Sale</a></li>
+      <li><a class="navbar__menu-item" href="#new-arrivals" data-route="shop">New Arrivals</a></li>
+      <li><a class="navbar__menu-item" href="#brands" data-route="shop">Brands</a></li>
+    </ul>
+
+    <div class="navbar__search">
+      <i class="bi bi-search navbar__search-icon"></i>
+      <input type="search" id="nav-search" class="navbar__search-field" placeholder="Search for products..." autocomplete="off" />
+    </div>
+
+    <div class="navbar__actions">
+      <button class="navbar__action-btn navbar__action-btn--search-mobile" id="nav-search-mobile-trigger" aria-label="Search">
+        <i class="bi bi-search"></i>
+      </button>
+      <div class="navbar__cart-btn">
+        <a href="#" class="navbar__action-btn" id="nav-cart-btn" data-route="cart" aria-label="Cart">
+          <i class="bi bi-bag"></i>
+        </a>
+        <span class="navbar__cart-btn-badge u-hide" id="cart-badge">0</span>
+      </div>
+      <a href="#" class="navbar__action-btn" aria-label="Account">
+        <i class="bi bi-person"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="navbar__search-dropdown" id="nav-search-dropdown">
+    <div class="navbar__search-dropdown-inner">
+      <i class="bi bi-search navbar__search-dropdown-icon"></i>
+      <input type="search" id="nav-search-dropdown-input" class="navbar__search-dropdown-field" placeholder="Search for products..." autocomplete="off" />
+    </div>
+  </div>
+
+  <div class="navbar__drawer" id="nav-drawer">
+    <div class="navbar__drawer-panel">
+      <div class="navbar__drawer-close">
+        <button id="nav-drawer-close" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <a href="/" class="navbar__drawer-brand" data-route="home">SHOP.CO</a>
+      <ul class="navbar__drawer-nav">
+        <li class="navbar__drawer-nav-item"><a href="#" class="navbar__drawer-link" data-route="home">Home</a></li>
+        <li class="navbar__drawer-nav-item"><a href="#" class="navbar__drawer-link" data-route="shop">Shop</a></li>
+        <li class="navbar__drawer-nav-item"><a href="#on-sale" class="navbar__drawer-link" data-route="shop">On Sale</a></li>
+        <li class="navbar__drawer-nav-item"><a href="#new-arrivals" class="navbar__drawer-link" data-route="shop">New Arrivals</a></li>
+        <li class="navbar__drawer-nav-item"><a href="#brands" class="navbar__drawer-link" data-route="shop">Brands</a></li>
+        <li class="navbar__drawer-nav-item"><a href="#" class="navbar__drawer-link" data-route="cart">Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>

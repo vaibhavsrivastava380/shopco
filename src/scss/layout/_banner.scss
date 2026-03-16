@@ -1,0 +1,54 @@
+.top-banner {
+  background: $color-black;
+  color: $color-white;
+  text-align: center;
+  padding: 0.55rem 1rem;
+  font-size: 0.75rem;
+  position: relative;
+  overflow: hidden;
+
+  @media (min-width: 640px) {
+    font-size: $font-size-sm;
+  }
+
+  &__inner {
+    max-width: $max-width-frame;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  &__text {
+    a {
+      color: $color-white;
+      font-weight: 600;
+      text-decoration: underline;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+
+  &__close {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: $color-white;
+    font-size: 1rem;
+    opacity: 0.7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    cursor: pointer;
+
+    @media (min-width: 1024px) {
+      right: 1.5rem;
+    }
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+}

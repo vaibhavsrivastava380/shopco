@@ -1,0 +1,40 @@
+<div class="cart-item" data-cart-item-id="{{id}}">
+
+  <a href="#" class="cart-item__image-link" data-route="product" data-product-id="{{id}}">
+    <img src="{{srcUrl}}" alt="{{name}}" class="cart-item__image" loading="lazy" />
+  </a>
+
+  <div class="cart-item__body">
+    <div class="cart-item__top">
+      <a href="#" class="cart-item__name" data-route="product" data-product-id="{{id}}">{{name}}</a>
+      <button class="cart-item__delete-btn" aria-label="Remove item" data-remove-id="{{id}}">
+        <i class="bi bi-trash-fill"></i>
+      </button>
+    </div>
+
+    <div class="cart-item__bottom">
+
+      <div class="cart-item__pricing">
+        {{#if discountedPrice}}
+          <span class="cart-item__price">${{discountedPrice}}</span>
+          <span class="cart-item__price-original">${{price}}</span>
+          {{#if discountPercent}}
+          <span class="cart-item__discount-badge">-{{discountPercent}}%</span>
+          {{/if}}
+        {{else}}
+          <span class="cart-item__price">${{price}}</span>
+        {{/if}}
+      </div>
+
+      <div class="qty-counter" data-qty-id="{{id}}">
+        <button class="qty-counter__btn" data-qty-action="decrease" data-item-id="{{id}}" aria-label="Decrease">
+          <i class="bi bi-dash"></i>
+        </button>
+        <span class="qty-counter__value" id="qty-{{id}}">{{quantity}}</span>
+        <button class="qty-counter__btn" data-qty-action="increase" data-item-id="{{id}}" aria-label="Increase">
+          <i class="bi bi-plus"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

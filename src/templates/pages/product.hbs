@@ -1,0 +1,141 @@
+<main id="product-detail-main">
+  <div class="page-container">
+    <hr class="hr-divider" />
+
+     <nav aria-label="breadcrumb" class="product-detail__breadcrumb">
+       <ol class="breadcrumbs__list">
+         <li class="breadcrumbs__item"><a href="#" data-route="home">Home</a></li>
+         <li class="breadcrumbs__divider">/</li>
+         <li class="breadcrumbs__item"><a href="#" data-route="shop">Shop</a></li>
+         <li class="breadcrumbs__divider">/</li>
+         <li class="breadcrumbs__item active" aria-current="page" id="product-breadcrumb-name">Product</li>
+       </ol>
+     </nav>
+
+     <div id="product-loading" class="u-hide">
+       <div class="row g-4">
+         <div class="col-12 col-md-6">
+           <div class="product-detail__skeleton-img"></div>
+         </div>
+         <div class="col-12 col-md-6">
+           <div class="product-detail__skeleton-title"></div>
+           <div class="product-detail__skeleton-rating"></div>
+           <div class="product-detail__skeleton-text"></div>
+           <div class="product-detail__skeleton-text product-detail__skeleton-text--w80"></div>
+         </div>
+       </div>
+     </div>
+
+    <section
+      id="product-detail-content"
+      class="product-detail__content u-hide"
+    >
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6">
+          <div class="product-detail__gallery">
+            <div class="product-detail__thumbs" id="product-thumbs"></div>
+            <div class="product-detail__main-image" id="zoom-img-container">
+              <img id="product-main-img" class="product-detail__main-img" src="" alt="" loading="lazy" />
+              <div id="zoom-lens" class="zoom-lens"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="product-detail__info">
+            <h1 class="product-detail__title" id="product-title"></h1>
+
+            <div class="product-detail__rating">
+              <span
+                class="product-detail__rating-stars"
+                id="product-stars"
+              ></span>
+              <span
+                class="product-detail__rating-value"
+                id="product-rating-value"
+              ></span>
+            </div>
+
+            <div class="product-detail__pricing" id="product-pricing"></div>
+
+            <p class="product-detail__description" id="product-description">
+              This graphic t-shirt is perfect for any occasion. Crafted from a
+              soft and breathable fabric, it offers superior comfort and style.
+            </p>
+
+            <hr class="product-detail__divider" />
+
+            <div class="product-detail__add-to-cart-row">
+              <div class="qty-counter" id="detail-qty-counter">
+                <button
+                  class="qty-counter__btn"
+                  id="detail-qty-decrease"
+                  aria-label="Decrease"
+                >
+                  <i class="bi bi-dash"></i>
+                </button>
+                <span class="qty-counter__value" id="detail-qty-value">1</span>
+                <button
+                  class="qty-counter__btn"
+                  id="detail-qty-increase"
+                  aria-label="Increase"
+                >
+                  <i class="bi bi-plus"></i>
+                </button>
+              </div>
+              <button
+                class="btn-add-to-cart product-detail__add-to-cart-btn"
+                id="add-to-cart-btn"
+              >
+                <i class="bi bi-bag-plus"></i>
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="product-tabs u-hide" id="product-tabs">
+      <div class="product-tabs__nav">
+        <button class="product-tabs__tab active" data-tab="details">Product
+          Details</button>
+        <button class="product-tabs__tab" data-tab="reviews">Rating &amp;
+          Reviews</button>
+        <button class="product-tabs__tab" data-tab="faqs">FAQs</button>
+      </div>
+
+      <div class="product-tabs__panel active" id="tab-details">
+        <p class="product-tabs__text" id="tab-details-text">
+          Quality material with premium stitching. Machine washable.
+        </p>
+      </div>
+      <div class="product-tabs__panel" id="tab-reviews">
+        <div class="product-tabs__reviews-grid" id="tab-reviews-grid">
+
+        </div>
+      </div>
+      <div class="product-tabs__panel" id="tab-faqs">
+        <p class="product-tabs__text">
+          <strong>Q: Is free shipping available?</strong><br />
+          A: Yes, free shipping on all orders above $50.<br /><br />
+          <strong>Q: What is the return policy?</strong><br />
+          A: Items can be returned within 30 days of delivery.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-detail__related-sec" id="related-products-sec">
+    <section class="product-list-sec" aria-label="You Might Also Like">
+      <div class="product-list-sec__header">
+        <h2 class="product-list-sec__title font-display">YOU MIGHT ALSO LIKE</h2>
+      </div>
+      <div class="product-list-sec__grid" id="related-products-grid">
+
+      </div>
+    </section>
+  </div>
+
+</main>
